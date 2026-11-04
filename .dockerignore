@@ -1,0 +1,6 @@
+*.sql
+.git
+.gitignore
+.DS_Store
+.env
+README_DEPLOIEMENT.md
