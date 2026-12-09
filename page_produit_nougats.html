@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Les Bon-bons</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-container"> <!--sert dans le css pour aligné les élements -->
+
+        <div class="logo"> <!--logo reglée avec le css apres pour la taille -->
+            <img src="img/vrai_image/logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="page_catalogue1.html">Accueil</a>
+            <a href="page_a_propos.html">A propos de nous</a>
+            <a href="page_contact.html">Contact</a>
+        </nav>
+
+        <div class="header-right"> <!-- les élment a droit plus centrée utilisateurs -->
+
+            <span class="bonjour">Bonjour</span> <!-- afficher un petit texte-->
+
+            <a href="page_panier.html" class="cart">
+                🛒 <span id="nombre-panier">0</span> <!-- id nombre sert pour le java script pour qu'il puisse changer-->
+            </a>
+
+            <a href="index.html" class="btn-deconnexion">
+                Déconnexion
+            </a>
+
+        </div>
+
+    </div>
+
+</header><link rel="stylesheet" href="style/page_produit.css">
+
+<main class="page-produit">
+
+    <section class="bloc-produit orange">
+
+        <div class="image-produit">
+            <img src="img/vrai_image/nougats.png" alt="Nougats">
+        </div>
+
+        <div class="infos-produit">
+
+            <h1>Nougats</h1>
+
+            <p>
+                Un nougat bio artisanal aux amandes et figues de Provence.
+                Une recette gourmande avec 30 % de sucres ajoutés en moins.
+            </p>
+
+            <p>Poids : 150 g</p>
+
+            <div class="ligne-achat">
+                <button id="moins">-</button>
+                <span id="quantite">1</span>
+                <button id="plus">+</button>
+
+                <p class="prix">14.99€</p>
+
+                <button id="valider">Valider</button> <!-- sert a valider grace au fonctio js -->
+            </div>
+
+            <h2>AVIS</h2>
+
+            <div class="avis">
+                <div class="avis-box">
+                    <p>Mary R.</p>
+                    <p>★★★★★</p>
+                    <p>Super bonbons</p>
+                </div>
+
+                <div class="avis-box">
+                    <p>Alex P.</p>
+                    <p>★★★☆☆</p>
+                    <p>Avec le café ça passe bien !</p>
+                </div>
+
+                <div class="avis-box">
+                    <p>Joël C.</p>
+                    <p>★★★★★</p>
+                    <p>J’ai adoré en manger tout la journée !</p>
+                </div>
+
+                <div class="avis-box">
+                    <p>Marie L.</p>
+                    <p>★★★★★</p>
+                    <p>Super pour le goûter !</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="js/produit.js"></script>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-colonne">
+            <h3>Boutique</h3>
+            <a href="#">Regions</a>
+            <a href="#">Ville</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>A propos de nous</h3>
+            <a href="#">Notre histoire</a>
+            <a href="#">Nos valeurs</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Mentions légales</h3>
+            <a href="#">Politiques de confidentialité</a>
+            <a href="#">Politique de cookies</a>
+        </div>
+
+    </div>
+
+    <div class="footer-reseaux">
+
+        <a href="#"><img src="img/vrai_image/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="img/vrai_image/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="img/vrai_image/tiktok.png" alt="TikTok"></a>
+        <a href="#"><img src="img/vrai_image/twitter.png" alt="Twitter"></a>
+
+    </div>
+
+</footer>
+</body>
+</html>

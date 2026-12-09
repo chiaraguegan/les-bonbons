@@ -108,7 +108,8 @@ function afficherPanier(){
 
         let boutonVoir = document.createElement("button");
         boutonVoir.className = "btn-panier";
-        boutonVoir.textContent = "Voir le panier"; // voir la page panier complete 
+        boutonVoir.textContent = "Voir le panier";
+        boutonVoir.addEventListener('click', () => { window.location.href = 'page_panier.html'; });
 
         let boutonSupprimer = document.createElement("button");
         boutonSupprimer.className = "supprimer";

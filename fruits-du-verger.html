@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Les Bon-bons</title>
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="header-container"> <!--sert dans le css pour aligné les élements -->
+
+        <div class="logo"> <!--logo reglée avec le css apres pour la taille -->
+            <img src="img/vrai_image/logo.png" alt="Logo">
+        </div>
+
+        <nav>
+            <a href="page_catalogue1.html">Accueil</a>
+            <a href="page_a_propos.html">A propos de nous</a>
+            <a href="page_contact.html">Contact</a>
+        </nav>
+
+        <div class="header-right"> <!-- les élment a droit plus centrée utilisateurs -->
+
+            <span class="bonjour">Bonjour</span> <!-- afficher un petit texte-->
+
+            <a href="page_panier.html" class="cart">
+                🛒 <span id="nombre-panier">0</span> <!-- id nombre sert pour le java script pour qu'il puisse changer-->
+            </a>
+
+            <a href="index.html" class="btn-deconnexion">
+                Déconnexion
+            </a>
+
+        </div>
+
+    </div>
+
+</header><link rel="stylesheet" href="style/categorie.css">
+
+<main class="page-categorie">
+
+    <img src="img/vrai_image/banniere.png" alt="Bannière Les Bon-bons" class="banniere-catalogue">
+
+    <div class="tri">
+        <button id="btn-tri">Trier par ▼</button>
+
+        <div id="menu-tri" class="menu-tri">
+<a href="fruits-du-verger.html">Fruits du Verger</a>
+<a href="fruits-exotiques-rares.html">Fruits Exotiques &amp; Rares</a>
+<a href="agrumes-de-provence.html">Agrumes de Provence</a>
+<a href="traditions-gourmandes.html">Traditions Gourmandes</a>
+<a href="nature-bien-etre.html">Nature &amp; Bien-être</a>
+            </div>
+    </div>
+
+    <h1>Fruits du Verger</h1>
+
+    <section class="produits-categorie">
+<div class="carte-produit bleu"> <!--on crée la cards avec la couleurs qui change en fonction -->
+
+                            <a href="#" class="lien-produit">
+                                <img src="img/vrai_image/figue.png" alt="Figues"> <!-- toutes les données sont recupere le la base de données et retranscrite -->
+                                <h3>Figues</h3>
+                            </a>
+
+                            <p>17,99 €</p>
+
+                            <p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
+
+                                <!-- les atribut data servent a les transmettre les infos au js, quand on appuie sur ajouter au panier on a recupere les données... -->
+                                <button class="ajout-panier"
+                                    data-nom="Figues"
+                                    data-prix="17,99 €"
+                                    data-image="img/vrai_image/figue.png"
+                                    data-couleur="bleu">
+                                    Ajouter au panier
+                                </button>
+
+                            
+
+                            <p>★ ★ ★ ☆</p>
+
+                        </div>
+<div class="carte-produit bleu"> <!--on crée la cards avec la couleurs qui change en fonction -->
+
+                            <a href="#" class="lien-produit">
+                                <img src="img/vrai_image/raisin.png" alt="Raisin"> <!-- toutes les données sont recupere le la base de données et retranscrite -->
+                                <h3>Raisin</h3>
+                            </a>
+
+                            <p>17,99 €</p>
+
+                            <p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
+
+                                <!-- les atribut data servent a les transmettre les infos au js, quand on appuie sur ajouter au panier on a recupere les données... -->
+                                <button class="ajout-panier"
+                                    data-nom="Raisin"
+                                    data-prix="17,99 €"
+                                    data-image="img/vrai_image/raisin.png"
+                                    data-couleur="bleu">
+                                    Ajouter au panier
+                                </button>
+
+                            
+
+                            <p>★ ★ ★ ☆</p>
+
+                        </div>
+<div class="carte-produit bleu"> <!--on crée la cards avec la couleurs qui change en fonction -->
+
+                            <a href="#" class="lien-produit">
+                                <img src="img/vrai_image/abricot.png" alt="Abricot"> <!-- toutes les données sont recupere le la base de données et retranscrite -->
+                                <h3>Abricot</h3>
+                            </a>
+
+                            <p>17,99 €</p>
+
+                            <p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
+
+                                <!-- les atribut data servent a les transmettre les infos au js, quand on appuie sur ajouter au panier on a recupere les données... -->
+                                <button class="ajout-panier"
+                                    data-nom="Abricot"
+                                    data-prix="17,99 €"
+                                    data-image="img/vrai_image/abricot.png"
+                                    data-couleur="bleu">
+                                    Ajouter au panier
+                                </button>
+
+                            
+
+                            <p>★ ★ ★ ☆</p>
+
+                        </div>
+<div class="carte-produit bleu"> <!--on crée la cards avec la couleurs qui change en fonction -->
+
+                            <a href="#" class="lien-produit">
+                                <img src="img/vrai_image/peche.png" alt="Pêches"> <!-- toutes les données sont recupere le la base de données et retranscrite -->
+                                <h3>Pêches</h3>
+                            </a>
+
+                            <p>17,99 €</p>
+
+                            <p>Aux saveurs de fruits locaux, cultivés avec soin.</p>
+
+                                <!-- les atribut data servent a les transmettre les infos au js, quand on appuie sur ajouter au panier on a recupere les données... -->
+                                <button class="ajout-panier"
+                                    data-nom="Pêches"
+                                    data-prix="17,99 €"
+                                    data-image="img/vrai_image/peche.png"
+                                    data-couleur="bleu">
+                                    Ajouter au panier
+                                </button>
+
+                            
+
+                            <p>★ ★ ★ ☆</p>
+
+                        </div>
+<div class="carte-produit bleu"> <!--on crée la cards avec la couleurs qui change en fonction -->
+
+                            <a href="#" class="lien-produit">
+                                <img src="img/vrai_image/figue.png" alt="figue"> <!-- toutes les données sont recupere le la base de données et retranscrite -->
+                                <h3>figue</h3>
+                            </a>
+
+                            <p>17,99 €</p>
+
+                            <p>Au saveur de fruits locaux, cultivés ...</p>
+
+                                <!-- les atribut data servent a les transmettre les infos au js, quand on appuie sur ajouter au panier on a recupere les données... -->
+                                <button class="ajout-panier"
+                                    data-nom="figue"
+                                    data-prix="17,99 €"
+                                    data-image="img/vrai_image/figue.png"
+                                    data-couleur="bleu">
+                                    Ajouter au panier
+                                </button>
+
+                            
+
+                            <p>★ ★ ★ ☆</p>
+
+                        </div>
+</section>
+
+    <aside id="barre-panier" class="barre-panier">
+
+    <a href="page_panier.html" class="titre-panier">
+        Votre panier...
+        <span>🛒</span>
+    </a>
+
+    <div id="contenu-panier"></div>
+
+</aside>
+
+</main>
+
+<script src="js/catalogue.js"></script>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-colonne">
+            <h3>Boutique</h3>
+            <a href="#">Regions</a>
+            <a href="#">Ville</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>A propos de nous</h3>
+            <a href="#">Notre histoire</a>
+            <a href="#">Nos valeurs</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h3>Mentions légales</h3>
+            <a href="#">Politiques de confidentialité</a>
+            <a href="#">Politique de cookies</a>
+        </div>
+
+    </div>
+
+    <div class="footer-reseaux">
+
+        <a href="#"><img src="img/vrai_image/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="img/vrai_image/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="img/vrai_image/tiktok.png" alt="TikTok"></a>
+        <a href="#"><img src="img/vrai_image/twitter.png" alt="Twitter"></a>
+
+    </div>
+
+</footer>
+</body>
+</html>
